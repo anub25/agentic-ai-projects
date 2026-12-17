@@ -1,0 +1,22 @@
+{
+    "agents": [
+        {
+            "config": "agent_configs/Project-Nightingale-Launch-Center.json",
+            "id": "agent_5601ma0e3s9tehhrw6dfhtpavbfr",
+            "branch_id": "agtbrch_2201ma0e3tadf3ytg5ntkh95fcqq",
+            "version_id": "agtvrsn_8501ma0p6g5ffw0ss6260xhd423b"
+        },
+        {
+            "config": "agent_configs/New-agent.json",
+            "id": "agent_3801m9randjyf9pasj31e4crhcrk",
+            "branch_id": "agtbrch_9301m9ranedsfp3r919nrfkn7a66",
+            "version_id": "agtvrsn_6001m9ranee8fsc90ymws1k8gt9a"
+        },
+        {
+            "config": "agent_configs/My-Agent.json",
+            "id": "agent_1301m9rakd0efv3bwx0tnjhs5715",
+            "branch_id": "agtbrch_7901m9rakdy1f4gvdyd6c6x9pztc",
+            "version_id": "agtvrsn_4301m9rakdyvfrfa9enr2nzgebaw"
+        }
+    ]
+}
